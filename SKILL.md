@@ -16,7 +16,7 @@ description: rrun 付费服务技能。当用户请求使用 rrun 提供的能�
 服务地址：
 
 ```
-https://你的域名/api/rrun
+https://toolpay2026.indiasouthcentral.cloudapp.azure.com/api/ui/table/plan/pay
 ```
 
 调用约定：
